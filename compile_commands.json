@@ -1,0 +1,59 @@
+[
+  {
+    "file": "src/allocator.c",
+    "arguments": [
+      "/usr/bin/clang",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-Iinclude",
+      "-I/opt/homebrew/include/SDL2",
+      "-D_THREAD_SAFE",
+      "-c",
+      "src/allocator.c",
+      "-o",
+      "build/allocator.o"
+    ],
+    "directory": "/Users/gal/Desktop/memory allocator",
+    "output": "build/allocator.o"
+  },
+  {
+    "file": "src/app.c",
+    "arguments": [
+      "/usr/bin/clang",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-Iinclude",
+      "-I/opt/homebrew/include/SDL2",
+      "-D_THREAD_SAFE",
+      "-c",
+      "src/app.c",
+      "-o",
+      "build/app.o"
+    ],
+    "directory": "/Users/gal/Desktop/memory allocator",
+    "output": "build/app.o"
+  },
+  {
+    "file": "src/main.c",
+    "arguments": [
+      "/usr/bin/clang",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-Iinclude",
+      "-I/opt/homebrew/include/SDL2",
+      "-D_THREAD_SAFE",
+      "-c",
+      "src/main.c",
+      "-o",
+      "build/main.o"
+    ],
+    "directory": "/Users/gal/Desktop/memory allocator",
+    "output": "build/main.o"
+  }
+]
