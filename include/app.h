@@ -2,6 +2,7 @@
 #define APP_H
 
 #include <SDL.h>
+#include "allocator.h"
 
 #define SCREEN_WIDTH 1280
 #define SCREEN_HEIGHT 720
@@ -10,6 +11,7 @@ typedef struct{
     SDL_Window *window;
     SDL_Renderer *renderer;
     int running;
+    Allocator allocator;
 
 } AppState;
 

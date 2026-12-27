@@ -5,6 +5,7 @@
 int main(int argc, char *argv[]) {
     (void)argc;
     (void)argv;
+    
 
     AppState state = {0};
     initSDL(&state);
