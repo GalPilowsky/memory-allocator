@@ -28,3 +28,11 @@ $(OBJ_DIR):
 
 clean:
 	rm -rf $(OBJ_DIR) $(TARGET)
+
+web:
+	mkdir -p docs
+	emcc $(SRCS) -std=c99 -O2 -I$(INC_DIR) \
+		-s USE_SDL=2 \
+		-s EXPORTED_RUNTIME_METHODS='["ccall"]' \
+		--shell-file shell.html \
+		-o docs/index.html

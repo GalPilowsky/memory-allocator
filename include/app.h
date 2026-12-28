@@ -5,10 +5,10 @@
 #include "allocator.h"
 
 #define SCREEN_WIDTH 1280
-#define SCREEN_HEIGHT 720
+#define SCREEN_HEIGHT 300
 
 #define BAR_X 60
-#define BAR_Y 120
+#define BAR_Y 80
 
 #define BAR_W 1160
 #define BAR_H 140
