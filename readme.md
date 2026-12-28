@@ -5,7 +5,7 @@ A from-scratch **1024-byte heap allocator** (`my_malloc` / `my_free`) written in
 <img width="1362" height="634" alt="image" src="https://github.com/user-attachments/assets/e7f1980f-e758-4663-9961-e79654425139" />
 
 
-<h3 align="center"><a href="https://galpilowsky.github.io/memory-allocator/">Try Live Demo</a></h3>
+<h1 align="center"><a href="https://galpilowsky.github.io/memory-allocator/">Try Live Demo</a></h3>
 
 ## Features
 
