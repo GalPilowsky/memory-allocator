@@ -34,6 +34,6 @@ void alloc_init(Allocator *allocator);
 void* my_malloc(Allocator *allocator, size_t req_size);
 
 void my_free(Allocator *allocator, void *ptr);
-
+void switch_strategy(Allocator *allocator);
 
 #endif
